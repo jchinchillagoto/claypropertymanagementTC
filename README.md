@@ -1,8 +1,11 @@
 Terms and Conditions for SMS Messaging
 Effective Date: December 10, 2026
 
-By opting in to receive SMS/text messages from Clay Property Management, you agree to the following Terms and Conditions.
+By opting in to receive SMS messages from Clay Property Management, you agree to receive customer care messages.
 
+Message frequency: Message frequency may vary. On average, 1-2 messages per month.
+Privacy Policy: Please review our Privacy Policy at https://github.com/jchinchillagoto/claypropertymanagementPP
+Consent to receive SMS messages is not a condition of purchase. Message and data rates may apply. You can reply STOP to opt out at any time and reply HELP for assistance.
 Business Information
 
 Clay Property Management
